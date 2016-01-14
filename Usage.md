@@ -3,7 +3,7 @@
 To train a parser, you need:
 
   * A dependency treebank in CoNLL-X format.
-  * A feature specification file ([basic example](https://github.com/danieldk/dpar/blob/pproj/example/example.features), [example using morphology](https://github.com/danieldk/dpar/blob/pproj/example/clarin-2015.features)
+  * A feature specification file ([basic example](https://github.com/danieldk/dpar/blob/pproj/example/example.features), [example using morphology](https://github.com/danieldk/dpar/blob/pproj/example/clarin-2015.features))
   * A parser configuration file ([example](https://github.com/danieldk/dpar/blob/pproj/example/parser.conf))
 
 You can then train the parser using `dpar-train`:
